@@ -1,4 +1,4 @@
-    package dsa;
+    package DSA;
     import java.util.*;
     import java.io.*;
 

@@ -1,4 +1,4 @@
-package BasicMath;
+package DSA;
 
 import java.util.Scanner;
 //given the number n, count the number of digits in n.  
