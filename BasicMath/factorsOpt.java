@@ -1,4 +1,4 @@
-package DSA;
+package BasicMath;
 
 import java.util.ArrayList;
 import java.util.Scanner;
